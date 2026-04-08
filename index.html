@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="">
+    <meta name="keywords" content="">
+    <title>나이키</title>
+    <!-- 플러그인, 웹글꼴 연결 -->
+    <!--swiper 필수 css cdn 연결-->
+    <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.css">
+    <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css">
+    <!--swiper 필수 JS cdn 연결-->
+    <script src="https://unpkg.com/swiper/swiper-bundle.js"></script>
+    <script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
+    <!-- 개별 사용자 디자인 파일 -->
+    <link rel="stylesheet" href="./style/reset.css">
+    <link rel="stylesheet" href="./style/common.css">
+    <link rel="stylesheet" href="./style/index.css">
+    <link rel="stylesheet" href="./style/responsive.css">
+    <script src="./script/common.js" defer></script>
+    <script src="./script/index.js" defer></script>
+</head>
+<body>
+    <div id="wrap">
+        <header>
+            <div class="h_top">
+                <img src="" alt=""><!-- just do it 이미지 삽입 후 자동 슬라이드 디자인예정 -->
+            </div>
+            <div class="h_btm">
+                <nav>
+                    <ul class="gnb">
+                        <li>
+                            <a href="#">New</a>
+                            <ul class="depth_2"><!-- 호버시 펼쳐짐 -->
+                                <li><a href="#">신상품</a></li>
+                            </ul>
+                        </li>
+                        <li>
+                            <a href="#">Men</a>
+                            <ul class="depth_2"><!-- 호버시 펼쳐짐 -->
+                                <li><a href="#">신상품</a></li>
+                            </ul>
+                        </li>
+                        <li>
+                            <a href="#">Women</a>
+                            <ul class="depth_2"><!-- 호버시 펼쳐짐 -->
+                                <li><a href="#">신상품</a></li>
+                            </ul>
+                        </li>
+                        <li>
+                            <a href="#">Kids</a>
+                            <ul class="depth_2"><!-- 호버시 펼쳐짐 -->
+                                <li><a href="#">신상품</a></li>
+                            </ul>
+                        </li>
+                        <li>
+                            <a href="#">Jordan</a>
+                            <ul class="depth_2"><!-- 호버시 펼쳐짐 -->
+                                <li><a href="#">신상품</a></li>
+                            </ul>
+                        </li>
+                        <li>
+                            <a href="#">NikeSKIMS</a>
+                            <ul class="depth_2"><!-- 호버시 펼쳐짐 -->
+                                <li><a href="#">신상품</a></li>
+                            </ul>
+                        </li>
+                        <li>
+                            <a href="#">Sale</a>
+                            <ul class="depth_2"><!-- 호버시 펼쳐짐 -->
+                                <li><a href="#">신상품</a></li>
+                            </ul>
+                        </li>
+                        <li>
+                            <a href="#">SC</a>
+                            <ul class="depth_2"><!-- 호버시 펼쳐짐 -->
+                                <li><a href="#">신상품</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </nav>
+                <h1><a href="#"><img src="./images/common/nike_logo.svg" alt="나이키"></a></h1>
+                <div class="snb">
+                    <a href="#"><img src="" alt="검색창실행하기">
+                        <input type="search" name="text" value="" placeholder="검색어를 입력하세요." autofocus><!-- 검색아이콘 클릭시 실행 -->
+                    </a>
+                    <a href="#"><img src="" alt="장바구니바로가기"></a>
+                    <a href="#"><img src="" alt="마이페이지바로가기"></a>
+                </div>
+            </div>
+        </header>
+        <main>
+            <div id="hero_bnr"> <!-- 히어로 배너 -->
+                <div class="swiper hero_swiper">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide slide1">
+                            <div class="bnr_contents">
+                                <h2>WE SERVES ATHLETES</h2>
+                                <p>신체를 지닌 모두가 운동선수 입니다.</p>
+                                <span>러닝 숍 바로가기</span>
+                            </div>
+                        </div>
+                        <div class="swiper-slide slide2">
+                            <div class="bnr_contents">
+                                <h2>대학생 할인 프로모션 진행중</h2>
+                                <p>대학생 인증 시 할인 쿠폰 지급.</p>
+                                <span>대학생 할인관 바로가기</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-button-prev prev"></div>
+                    <div class="swiper-button-next next"></div>
+                    <div class="swiper-scrollbar scrollbar"></div>
+                </div>
+            </div>
+            <div id="new_collection"><!-- 준비중 -->
+                <h1>NIKE NEW COLLECTION.</h1>
+                <p>나이키가 새롭게 선보이는 2026 트렌드 쉐이프.</p>
+                <div class="collection_box"></div>
+            </div>
+            <div class="product_display">
+                <div class="section">
+                    <h1>TIME SALE</h1>
+                <p class="timer">66:66:66(임의 값)</p>
+                </div>
+                <div class="product_display_box">
+                    <div class="swiper timesale_swiper">
+                        <div class="swiper-wrapper">
+                            <div class="swiper-slide slide1">
+                                <a href="#">
+                                    <img src="./images/product/timesale/nike_time_001.jpg" alt="">
+                                    <div class="detail">
+                                        <h2>나이키 모티바</h2>
+                                        <p class="price">97,300원</p>
+                                        <del>139,000원</del>
+                                        <span class="discount_rate">30% 할인</span>
+                                    </div>
+                                </a>
+                            </div>
+                            <div class="swiper-slide slide2">
+                                <a href="#">
+                                    <img src="./images/product/timesale/nike_time_002.jpg" alt="">
+                                    <div class="detail">
+                                        <h2>나이키 프리 메트콘 6</h2>
+                                        <p class="price">104,300원</p>
+                                        <del>149,000원</del>
+                                        <span class="discount_rate">30% 할인</span>
+                                    </div>
+                                </a>
+                            </div>
+                            <div class="swiper-slide slide3">
+                                <a href="#">
+                                    <img src="./images/product/timesale/nike_time_003.jpg" alt="">
+                                    <div class="detail">
+                                        <h2>나이키 루즈 버블 스커트</h2>
+                                        <p class="price">73,500원</p>
+                                        <del>105,000원</del>
+                                        <span class="discount_rate">30% 할인</span>
+                                    </div>
+                                </a>
+                            </div>
+                            <div class="swiper-slide slide4">
+                                <a href="#">
+                                    <img src="./images/product/timesale/nike_time_004.jpg" alt="">
+                                    <div class="detail">
+                                        <h2>나이키 엘리멘탈 프리미엄</h2>
+                                        <p class="price">50,100원</p>
+                                        <del>59,000원</del>
+                                        <span class="discount_rate">15% 할인</span>
+                                    </div>
+                                </a>
+                            </div>
+                            <div class="swiper-slide slide5">
+                                <a href="#">
+                                    <img src="./images/product/timesale/nike_time_005.jpg" alt="">
+                                    <div class="detail">
+                                        <h2>조던 드라이 핏 점프맨</h2>
+                                        <p class="price">18,400원</p>
+                                        <del>23,000원</del>
+                                        <span class="discount_rate">20% 할인</span>
+                                    </div>
+                                </a>
+                            </div>
+                            <div class="swiper-slide slide6">
+                                <a href="#">
+                                    <img src="./images/product/timesale/nike_time_006.jpg" alt="">
+                                    <div class="detail">
+                                        <h2>나이키 에브리데이 쿠션</h2>
+                                        <p class="price">29,700원</p>
+                                        <del>33,000원</del>
+                                        <span class="discount_rate">10% 할인</span>
+                                    </div>
+                                </a>
+                            </div>
+                            <div class="swiper-slide slide7">
+                                <a href="#">
+                                    <img src="./images/product/timesale/nike_time_007.jpg" alt="">
+                                    <div class="detail">
+                                        <h2>나이키 드라이 핏 클럽</h2>
+                                        <p class="price">29,700원</p>
+                                        <del>35,000원</del>
+                                        <span class="discount_rate">15% 할인</span>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-button-prev prev"></div>
+                    <div class="swiper-button-next next"></div>
+                </div>
+            </div>
+            <div class="product_display">
+                <div class="section">
+                    <h1>BEST SERIES</h1>
+                </div>
+                <div class="product_display_box">
+                    <div class="swiper best_swiper">
+                        <div class="swiper-wrapper">
+                            <div class="swiper-slide slide1">
+                                <a href="#">
+                                    <img src="./images/product/bestseries/nike_best_001.jpg" alt="">
+                                    <div class="detail">
+                                        <h2>나이키 에어포스 1</h2>
+                                        <p class="price">149,000원</p>
+                                    </div>
+                                </a>
+                            </div>
+                            <div class="swiper-slide slide2">
+                                <a href="#">
+                                    <img src="./images/product/bestseries/nike_best_002.jpg" alt="">
+                                    <div class="detail">
+                                        <h2>나이키 에어맥스</h2>
+                                        <p class="price">229,000원</p>
+                                    </div>
+                                </a>
+                            </div>
+                            <div class="swiper-slide slide3">
+                                <a href="#">
+                                    <img src="./images/product/bestseries/nike_best_003.jpg" alt="">
+                                    <div class="detail">
+                                        <h2>나이키 덩크 로우</h2>
+                                        <p class="price">149,000원</p>
+                                    </div>
+                                </a>
+                            </div>
+                            <div class="swiper-slide slide4">
+                                <a href="#">
+                                    <img src="./images/product/bestseries/nike_best_004.jpg" alt="">
+                                    <div class="detail">
+                                        <h2>나이키 줌 플라이</h2>
+                                        <p class="price">229,000원</p>
+                                    </div>
+                                </a>
+                            </div>
+                            <div class="swiper-slide slide5">
+                                <a href="#">
+                                    <img src="./images/product/bestseries/nike_best_005.jpg" alt="">
+                                    <div class="detail">
+                                        <h2>나이키 에어조던</h2>
+                                        <p class="price">149,000원</p>
+                                    </div>
+                                </a>
+                            </div>
+                            <div class="swiper-slide slide6">
+                                <a href="#">
+                                    <img src="./images/product/bestseries/nike_best_006.jpg" alt="">
+                                    <div class="detail">
+                                        <h2>나이키 코르테즈</h2>
+                                        <p class="price">119,000원</p>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-button-prev prev"></div>
+                    <div class="swiper-button-next next"></div>
+                </div>
+            </div>
+            <div id="for_runner">
+                <div id="for_runner_bnr">
+                    <p>Faster.</p>
+                    <p>than,</p>
+                    <p>Yesterday.</p>
+                </div>
+                <div class="product_display">
+                    <div class="section">
+                        <h1>FOR RUNNER</h1>
+                    </div>
+                    <div class="product_display_box">
+                        <div class="swiper runner_swiper">
+                            <div class="swiper-wrapper">
+                                <div class="swiper-slide slide1">
+                                    <a href="#">
+                                        <img src="./images/product/forrunner/nike_runner_001.jpg" alt="">
+                                        <div class="detail">
+                                            <h2>나이키 알파플라이</h2>
+                                            <p class="price">339,000원</p>
+                                        </div>
+                                    </a>
+                                </div>
+                                <div class="swiper-slide slide2">
+                                    <a href="#">
+                                        <img src="./images/product/forrunner/nike_runner_002.jpg" alt="">
+                                        <div class="detail">
+                                            <h2>나이키 스트럭처 플러스</h2>
+                                            <p class="price">199,000원</p>
+                                        </div>
+                                    </a>
+                                </div>
+                                <div class="swiper-slide slide3">
+                                    <a href="#">
+                                        <img src="./images/product/forrunner/nike_runner_003.jpg" alt="">
+                                        <div class="detail">
+                                            <h2>나이키 줌 플라이</h2>
+                                            <p class="price">229,000원</p>
+                                        </div>
+                                    </a>
+                                </div>
+                                <div class="swiper-slide slide4">
+                                    <a href="#">
+                                        <img src="./images/product/forrunner/nike_runner_004.jpg" alt="">
+                                        <div class="detail">
+                                            <h2>나이키 보메로 플러스</h2>
+                                            <p class="price">219,000원</p>
+                                        </div>
+                                    </a>
+                                </div>
+                                <div class="swiper-slide slide5">
+                                    <a href="#">
+                                        <img src="./images/product/forrunner/nike_runner_005.jpg" alt="">
+                                        <div class="detail">
+                                            <h2>나이키 러닝 라이트웨이트</h2>
+                                            <p class="price">25,000원</p>
+                                        </div>
+                                    </a>
+                                </div>
+                                <div class="swiper-slide slide6">
+                                    <a href="#">
+                                        <img src="./images/product/forrunner/nike_runner_006.jpg" alt="">
+                                        <div class="detail">
+                                            <h2>나이키 슬림 4.0</h2>
+                                            <p class="price">33,100원</p>
+                                        </div>
+                                    </a>
+                                </div>
+                                <div class="swiper-slide slide7">
+                                    <a href="#">
+                                        <img src="./images/product/forrunner/nike_runner_007.png" alt="">
+                                        <div class="detail">
+                                            <h2>나이키 린 플러스</h2>
+                                            <p class="price">28,300원</p>
+                                        </div>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-button-prev prev"></div>
+                        <div class="swiper-button-next next"></div>
+                    </div>
+                </div>
+            </div>
+        </main>
+        <footer></footer>
+    </div>
+</body>
+</html>
