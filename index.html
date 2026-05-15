@@ -1,3 +1,10 @@
+<!--
+ * GitHub Repository Phishing Alert Appeal & Project Verification
+이 페이지는 깃허브에서 발생한 피싱 경고 오탐지(False Positive)를 해명하고, 해당 코드가 순수한 학습 및 포트폴리오용임을 증명하기 위해 작성되었습니다.
+ * Project: Portfolio Prototype
+ * Warning: This html does not process actual transactions or user credentials.
+The similarity to the actual commercial site is purely for design practice.
+-->
 <!DOCTYPE html>
 <html lang="ko">
 <head>
@@ -25,7 +32,7 @@
     <div id="wrap">
         <header>
             <div class="h_top">
-                <img src="" alt=""><!-- just do it 이미지 삽입 후 자동 슬라이드 디자인예정 -->
+                <a href="#"><img src="./images/common/just.png" alt=""></a><!-- 임시 이미지 -->
             </div>
             <div class="h_btm">
                 <nav>
@@ -82,11 +89,11 @@
                 </nav>
                 <h1><a href="#"><img src="./images/common/nike_logo.svg" alt="나이키"></a></h1>
                 <div class="snb">
-                    <a href="#"><img src="" alt="검색창실행하기">
-                        <input type="search" name="text" value="" placeholder="검색어를 입력하세요." autofocus><!-- 검색아이콘 클릭시 실행 -->
+                    <a href="#" class="search_btn"><img src="./images/common/search.png" alt="검색창실행하기">
+                        <input type="search" name="text" value="" placeholder="검색어를 입력하세요." id="search" autofocus><!-- 검색아이콘 클릭시 실행 -->
                     </a>
-                    <a href="#"><img src="" alt="장바구니바로가기"></a>
-                    <a href="#"><img src="" alt="마이페이지바로가기"></a>
+                    <a href="#" class="cart_btn"><img src="./images/common/mycart.png" alt="장바구니바로가기"></a>
+                    <a href="#" class="user_btn"><img src="./images/common/user.png" alt="마이페이지바로가기"></a>
                 </div>
             </div>
         </header>
@@ -95,11 +102,13 @@
                 <div class="swiper hero_swiper">
                     <div class="swiper-wrapper">
                         <div class="swiper-slide slide1">
-                            <div class="bnr_contents">
-                                <h2>WE SERVES ATHLETES</h2>
-                                <p>신체를 지닌 모두가 운동선수 입니다.</p>
-                                <span>러닝 숍 바로가기</span>
-                            </div>
+                            <a href="#">
+                                <div class="bnr_contents">
+                                    <h2>WE SERVES ATHLETES</h2>
+                                    <p>신체를 지닌 모두가 운동선수 입니다.</p>
+                                    <span>러닝 숍 바로가기</span>
+                                </div>
+                            </a>
                         </div>
                         <div class="swiper-slide slide2">
                             <div class="bnr_contents">
@@ -116,91 +125,105 @@
             </div>
             <div id="new_collection"><!-- 준비중 -->
                 <h1>NIKE NEW COLLECTION.</h1>
-                <p>나이키가 새롭게 선보이는 2026 트렌드 쉐이프.</p>
+                <p>나이키가 새롭게 선보이는 2026 트렌드 셰이프</p>
                 <div class="collection_box"></div>
             </div>
-            <div class="product_display">
+            <div class="product_display time_sale">
                 <div class="section">
                     <h1>TIME SALE</h1>
-                <p class="timer">66:66:66(임의 값)</p>
+                    <p class="timer">66:66:66(임의 값)</p>
                 </div>
                 <div class="product_display_box">
                     <div class="swiper timesale_swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide slide1">
                                 <a href="#">
-                                    <img src="./images/product/timesale/nike_time_001.jpg" alt="">
+                                    <img src="./images/product/timesale/nike_time_001.jpg" alt="나이키 모티바">
                                     <div class="detail">
                                         <h2>나이키 모티바</h2>
-                                        <p class="price">97,300원</p>
-                                        <del>139,000원</del>
-                                        <span class="discount_rate">30% 할인</span>
+                                        <div class="price_wrap">
+                                            <p class="price">97,300원</p>
+                                            <del>139,000원</del>
+                                            <span class="discount_rate">30% 할인</span>
+                                        </div>
                                     </div>
                                 </a>
                             </div>
                             <div class="swiper-slide slide2">
                                 <a href="#">
-                                    <img src="./images/product/timesale/nike_time_002.jpg" alt="">
+                                    <img src="./images/product/timesale/nike_time_002.jpg" alt="나이키 프리 메트콘 6">
                                     <div class="detail">
                                         <h2>나이키 프리 메트콘 6</h2>
-                                        <p class="price">104,300원</p>
-                                        <del>149,000원</del>
-                                        <span class="discount_rate">30% 할인</span>
+                                        <div class="price_wrap">
+                                            <p class="price">104,300원</p>
+                                            <del>149,000원</del>
+                                            <span class="discount_rate">30% 할인</span>
+                                        </div>
                                     </div>
                                 </a>
                             </div>
                             <div class="swiper-slide slide3">
                                 <a href="#">
-                                    <img src="./images/product/timesale/nike_time_003.jpg" alt="">
+                                    <img src="./images/product/timesale/nike_time_003.jpg" alt="나이키 루즈 버블 스커트">
                                     <div class="detail">
                                         <h2>나이키 루즈 버블 스커트</h2>
-                                        <p class="price">73,500원</p>
-                                        <del>105,000원</del>
-                                        <span class="discount_rate">30% 할인</span>
+                                        <div class="price_wrap">
+                                            <p class="price">73,500원</p>
+                                            <del>105,000원</del>
+                                            <span class="discount_rate">30% 할인</span>
+                                        </div>
                                     </div>
                                 </a>
                             </div>
                             <div class="swiper-slide slide4">
                                 <a href="#">
-                                    <img src="./images/product/timesale/nike_time_004.jpg" alt="">
+                                    <img src="./images/product/timesale/nike_time_004.jpg" alt="나이키 엘리멘탈 프리미엄">
                                     <div class="detail">
                                         <h2>나이키 엘리멘탈 프리미엄</h2>
-                                        <p class="price">50,100원</p>
-                                        <del>59,000원</del>
-                                        <span class="discount_rate">15% 할인</span>
+                                        <div class="price_wrap">
+                                            <p class="price">50,100원</p>
+                                            <del>59,000원</del>
+                                            <span class="discount_rate">15% 할인</span>
+                                        </div>
                                     </div>
                                 </a>
                             </div>
                             <div class="swiper-slide slide5">
                                 <a href="#">
-                                    <img src="./images/product/timesale/nike_time_005.jpg" alt="">
+                                    <img src="./images/product/timesale/nike_time_005.jpg" alt="조던 드라이 핏 점프맨">
                                     <div class="detail">
                                         <h2>조던 드라이 핏 점프맨</h2>
-                                        <p class="price">18,400원</p>
-                                        <del>23,000원</del>
-                                        <span class="discount_rate">20% 할인</span>
+                                        <div class="price_wrap">
+                                            <p class="price">18,400원</p>
+                                            <del>23,000원</del>
+                                            <span class="discount_rate">20% 할인</span>
+                                        </div>
                                     </div>
                                 </a>
                             </div>
                             <div class="swiper-slide slide6">
                                 <a href="#">
-                                    <img src="./images/product/timesale/nike_time_006.jpg" alt="">
+                                    <img src="./images/product/timesale/nike_time_006.jpg" alt="나이키 에브리데이 쿠션">
                                     <div class="detail">
                                         <h2>나이키 에브리데이 쿠션</h2>
-                                        <p class="price">29,700원</p>
-                                        <del>33,000원</del>
-                                        <span class="discount_rate">10% 할인</span>
+                                        <div class="price_wrap">
+                                            <p class="price">29,700원</p>
+                                            <del>33,000원</del>
+                                            <span class="discount_rate">10% 할인</span>
+                                        </div>
                                     </div>
                                 </a>
                             </div>
                             <div class="swiper-slide slide7">
                                 <a href="#">
-                                    <img src="./images/product/timesale/nike_time_007.jpg" alt="">
+                                    <img src="./images/product/timesale/nike_time_007.jpg" alt="나이키 드라이 핏 클럽">
                                     <div class="detail">
                                         <h2>나이키 드라이 핏 클럽</h2>
-                                        <p class="price">29,700원</p>
-                                        <del>35,000원</del>
-                                        <span class="discount_rate">15% 할인</span>
+                                        <div class="price_wrap">
+                                            <p class="price">29,700원</p>
+                                            <del>35,000원</del>
+                                            <span class="discount_rate">15% 할인</span>
+                                        </div>
                                     </div>
                                 </a>
                             </div>
@@ -210,7 +233,7 @@
                     <div class="swiper-button-next next"></div>
                 </div>
             </div>
-            <div class="product_display">
+            <div class="product_display best_series">
                 <div class="section">
                     <h1>BEST SERIES</h1>
                 </div>
@@ -279,11 +302,13 @@
             </div>
             <div id="for_runner">
                 <div id="for_runner_bnr">
-                    <p>Faster.</p>
-                    <p>than,</p>
-                    <p>Yesterday.</p>
+                    <div class="text_box">
+                        <p>Faster.</p>
+                        <p>Than</p>
+                    </div>
+                    <p>Yesterday</p>
                 </div>
-                <div class="product_display">
+                <div class="product_display runner">
                     <div class="section">
                         <h1>FOR RUNNER</h1>
                     </div>
