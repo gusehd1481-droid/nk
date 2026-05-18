@@ -1,0 +1,32 @@
+/* ==========================================================header */
+#wrap header {
+    background-color: #000; 
+    display:flex; flex-flow:column nowrap; justify-content:space-between; height:max-content;
+}
+#wrap header * {color:#fff;}
+#wrap header .h_top {background-color:#fff; height:30px; display:flex; justify-content:space-between; align-items:center; width:100%;}
+#wrap header .h_top p {width:80px;}
+#wrap header .h_top p img {width:100%; display:block;} 
+#wrap header .h_btm {
+    display:flex; justify-content:space-between; align-items:center; 
+    height:70px; padding:0 40px;
+    position:sticky; top:0;
+}
+#wrap header .h_btm nav {}
+#wrap header .h_btm nav .gnb {display:flex;}
+#wrap header .h_btm nav .gnb > li {}
+#wrap header .h_btm nav .gnb > li a {display:block; padding:6px 12px; font-weight:300; }
+#wrap header .h_btm nav .gnb > li:first-child a {padding-left:0;}
+#wrap header .h_btm nav .gnb > li .depth_2 {display:none;}
+#wrap header .h_btm nav .gnb > li .depth_2 li {}
+#wrap header .h_btm nav .gnb > li .depth_2 li a {}
+#wrap header .h_btm > h1 {width:60px; position:absolute; left:50%; transform:translateX(-50%); }
+#wrap header .h_btm > h1 a {display:block; }
+#wrap header .h_btm > h1 a img {width:100%;}
+#wrap header .h_btm .snb {display:flex; gap:10px;}
+#wrap header .h_btm .snb a {width:24px; display:block;}
+#wrap header .h_btm .snb a img {width:100%;}
+#wrap header .h_btm .snb .search_btn {}
+#wrap header .h_btm .snb .search_btn #search {display:none;}
+#wrap header .h_btm .snb .cart_btn {}
+#wrap header .h_btm .snb .user_btn {}
